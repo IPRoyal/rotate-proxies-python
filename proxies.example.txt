@@ -1,0 +1,12 @@
+# One proxy per line. Blank lines and lines starting with # are skipped.
+# Copy this file to proxies.txt (it's in .gitignore) and add your own proxies.
+#
+# Accepted formats:
+#   http://user:pass@host:port      a full proxy URL
+#   host:port:user:pass             becomes http://user:pass@host:port
+#   host:port                       a proxy without credentials
+#
+# The addresses below are documentation placeholders (203.0.113.0/24) and won't connect.
+http://user:pass@203.0.113.10:12323
+http://user:pass@203.0.113.11:12323
+203.0.113.12:12323:user:pass
